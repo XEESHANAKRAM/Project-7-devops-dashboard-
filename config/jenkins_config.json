@@ -1,0 +1,13 @@
+{
+    "url": "http://localhost:8080",
+    "username": "admin",
+    "password": "your_jenkins_api_token",
+    "jobs_to_monitor": [
+        "frontend-build",
+        "backend-api",
+        "database-migration",
+        "deployment-pipeline"
+    ],
+    "refresh_interval": 30
+}
+        
